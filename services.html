@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - CloudHost Pro</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white font-['Inter'] transition-colors duration-300" id="body">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-white/5 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-cyan-400 to-purple-600 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">☁️</span>
+                    </div>
+                    <span class="text-2xl font-bold font-['Space_Grotesk'] bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">CloudHost Pro</span>
+                </a>
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-cyan-400 transition-colors">Home</a>
+                    <a href="features-pricing.html" class="hover:text-cyan-400 transition-colors">Features & Pricing</a>
+                    <a href="about.html" class="hover:text-cyan-400 transition-colors">About</a>
+                    <a href="services.html" class="hover:text-cyan-400 transition-colors">Services</a>
+                    <a href="blog.html" class="hover:text-cyan-400 transition-colors">Blog</a>
+                    <button id="darkModeToggle" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">
+                        <span id="darkModeIcon">🌙</span>
+                    </button>
+                    <div class="flex items-center gap-3">
+                        <a href="login.html" class="px-6 py-2 backdrop-blur-xl bg-white/10 border border-white/20 rounded-lg hover:bg-white/20 transition-all">Login</a>
+                        <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all">Register</a>
+                    </div>
+                </div>
+                <button class="lg:hidden text-2xl" id="mobileMenuBtn">☰</button>
+            </div>
+            <!-- Mobile & Tablet Menu -->
+            <div id="mobileMenu" class="hidden lg:hidden mt-4 pb-4 border-t border-white/10">
+                <div class="flex flex-col space-y-4 pt-4">
+                    <a href="index.html" class="hover:text-cyan-400 transition-colors py-2">Home</a>
+                    <a href="features-pricing.html" class="hover:text-cyan-400 transition-colors py-2">Features & Pricing</a>
+                    <a href="about.html" class="hover:text-cyan-400 transition-colors py-2">About</a>
+                    <a href="services.html" class="hover:text-cyan-400 transition-colors py-2">Services</a>
+                    <a href="blog.html" class="hover:text-cyan-400 transition-colors py-2">Blog</a>
+                    <div class="flex items-center gap-4 pt-2">
+                        <button id="darkModeToggleMobile" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors">
+                            <span id="darkModeIconMobile">🌙</span>
+                        </button>
+                        <a href="login.html" class="flex-1 px-4 py-2 backdrop-blur-xl bg-white/10 border border-white/20 rounded-lg hover:bg-white/20 transition-all text-center">Login</a>
+                        <a href="register.html" class="flex-1 px-4 py-2 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all text-center">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Hero -->
+    <section class="pt-32 pb-20 px-6 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl"></div>
+        </div>
+        <div class="container mx-auto max-w-6xl relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold font-['Space_Grotesk'] mb-6 bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+                Our Services
+            </h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                Comprehensive cloud hosting solutions tailored to your business needs
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20 px-6 bg-slate-800">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <a href="service-details.html?service=shared" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">☁️</div>
+                        <h3 class="text-2xl font-bold mb-3">Shared Cloud Hosting</h3>
+                        <p class="text-gray-400 mb-4">Perfect for small websites and blogs. Affordable and easy to manage.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ Unlimited bandwidth</li>
+                            <li>✓ Free SSL certificate</li>
+                            <li>✓ cPanel included</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="service-details.html?service=vps" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">🖥️</div>
+                        <h3 class="text-2xl font-bold mb-3">VPS Hosting</h3>
+                        <p class="text-gray-400 mb-4">Dedicated resources with full root access. Ideal for growing businesses.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ Full root access</li>
+                            <li>✓ SSD storage</li>
+                            <li>✓ Instant scaling</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="service-details.html?service=dedicated" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">🏢</div>
+                        <h3 class="text-2xl font-bold mb-3">Dedicated Cloud Servers</h3>
+                        <p class="text-gray-400 mb-4">Maximum performance and security for enterprise applications.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ Dedicated resources</li>
+                            <li>✓ Custom configurations</li>
+                            <li>✓ Priority support</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="service-details.html?service=managed" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">⚙️</div>
+                        <h3 class="text-2xl font-bold mb-3">Managed Hosting</h3>
+                        <p class="text-gray-400 mb-4">We handle the technical details so you can focus on your business.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ 24/7 monitoring</li>
+                            <li>✓ Automatic backups</li>
+                            <li>✓ Security updates</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="service-details.html?service=wordpress" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">📝</div>
+                        <h3 class="text-2xl font-bold mb-3">WordPress Cloud Hosting</h3>
+                        <p class="text-gray-400 mb-4">Optimized specifically for WordPress with one-click installs.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ Pre-installed WordPress</li>
+                            <li>✓ Auto-updates</li>
+                            <li>✓ WP-CLI access</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="service-details.html?service=developer" class="service-card-link group">
+                    <div class="neo-card p-8 rounded-2xl h-full hover:scale-105 transition-transform">
+                        <div class="text-5xl mb-4">💻</div>
+                        <h3 class="text-2xl font-bold mb-3">Developer Cloud</h3>
+                        <p class="text-gray-400 mb-4">API-first infrastructure with CI/CD integrations for developers.</p>
+                        <ul class="space-y-2 text-sm text-gray-300 mb-6">
+                            <li>✓ RESTful API</li>
+                            <li>✓ Git integration</li>
+                            <li>✓ Docker support</li>
+                        </ul>
+                        <div class="text-cyan-400 font-semibold group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">
+                            Learn More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 bg-gradient-to-r from-cyan-600 via-purple-600 to-pink-600">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-bold font-['Space_Grotesk'] mb-6">Ready to Get Started?</h2>
+            <p class="text-xl mb-8 text-white/90">Choose the perfect hosting solution for your needs</p>
+            <a href="register.html" class="inline-block px-10 py-4 bg-white text-purple-600 rounded-xl font-bold text-lg hover:shadow-2xl hover:scale-105 transition-all">
+                Start Free Trial
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-6 border-t border-white/10">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-cyan-400 to-purple-600 rounded-lg flex items-center justify-center">
+                            <span class="text-2xl">☁️</span>
+                        </div>
+                        <span class="text-xl font-bold font-['Space_Grotesk']">CloudHost Pro</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Fast, secure, and scalable cloud hosting solutions.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-cyan-400 transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-cyan-400 transition-colors">About</a></li>
+                        <li><a href="services.html" class="hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="blog.html" class="hover:text-cyan-400 transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-cyan-400 transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-cyan-400 transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>Email: support@cloudhost.pro</li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-sm text-gray-400">
+                <p>© 2025 CloudHost Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
